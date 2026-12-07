@@ -129,6 +129,10 @@ flowchart LR
 
 ## 截圖
 
-> TODO（截圖）：新增報銷單的表單，含示範明細。示範資料待補。
+### 新增報銷單
 
-> TODO（截圖）：報銷單的簽核進度。示範資料待補。
+![新增報銷單，含示範費用明細](screenshots/01-expense-form.jpg)
+
+### 送出後的簽核狀態
+
+![同一筆示範報銷單送出後，狀態為審核中](screenshots/02-expense-approval.jpg)
