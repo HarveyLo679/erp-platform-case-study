@@ -10,7 +10,7 @@ ERP Platform 是面向中小企業的多租戶、模組化、訂閱制 ERP 網�
 
 **問題**：以 ORM 的結構定義重建 ERP 資料庫時，租戶隔離（強制列級安全與 policy）和逐表授權能否保留？若 schema 交由 ORM 定義，CI、新環境與災難復原都會依 ORM 的 migration 歷程重建資料庫，歷程裡沒有的設定不會出現在重建結果中。
 
-**方法**：以手寫 SQL 建立 PostgreSQL 基準資料庫，涵蓋 ERP 所需的十一類 DDL（列級安全、policy、逐表授權、trigger、CHECK 約束、複合主鍵與複合外鍵、欄位註解、部分索引等）。四套 ORM（Prisma 6.19.3、Drizzle ORM 0.38.4、MikroORM 6.6.16、TypeORM 0.3.31）各以自己的結構定義重建同一個 schema，套用到另一個資料庫，再用同一支清點程式比對各類別的數量。
+**方法**：以手寫 SQL 建立 PostgreSQL 基準資料庫，涵蓋實驗清點的十一類 DDL（列級安全、policy、逐表授權、trigger、CHECK 約束、複合主鍵與複合外鍵、欄位註解、部分索引等）。四套 ORM（Prisma 6.19.3、Drizzle ORM 0.38.4、MikroORM 6.6.16、TypeORM 0.3.31）各以自己的結構定義重建同一個 schema，套用到另一個資料庫，再用同一支清點程式比對各類別的數量。
 
 **結果與決策**：
 
