@@ -129,6 +129,10 @@ The author posed the research question for the ORM experiment and asked for the 
 
 ## Screenshots
 
-> TODO (screenshot): new expense form with demo line items. Demo data to be added.
+### New expense claim
 
-> TODO (screenshot): an expense's approval progress. Demo data to be added.
+![New expense claim with sample line items](screenshots/01-expense-form.jpg)
+
+### Approval status after submission
+
+![The same demo expense claim shown as under review](screenshots/02-expense-approval.jpg)
