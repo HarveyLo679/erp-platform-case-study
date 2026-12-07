@@ -4,7 +4,7 @@
 
 ERP Platform is a multi-tenant, modular, subscription-based ERP web application for small and medium-sized businesses. In the isolated environment, expenses can be created, submitted and approved, and the print page can be viewed. Formal posting is not enabled, end-to-end acceptance is incomplete, and the project is paused.
 
-> This repo is a case study only and **contains no source code** (proprietary software).
+> This repo is a case study only and **contains no source code**.
 
 ## Main study: can an ORM preserve the database security settings?
 
