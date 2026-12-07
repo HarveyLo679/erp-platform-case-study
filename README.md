@@ -10,7 +10,7 @@ ERP Platform is a multi-tenant, modular, subscription-based ERP web application 
 
 **Question**: when the ERP database is rebuilt from an ORM's schema definitions, are tenant isolation (forced row-level security and policies) and per-table grants preserved? If the ORM owns the schema, CI, new environments and disaster recovery rebuild the database from the ORM's migration history, and settings missing from that history are missing from the rebuilt database.
 
-**Method**: a hand-written SQL PostgreSQL baseline covering eleven categories of DDL the ERP needs (row-level security, policies, per-table grants, triggers, CHECK constraints, composite primary and foreign keys, column comments, partial indexes and others). Four ORMs (Prisma 6.19.3, Drizzle ORM 0.38.4, MikroORM 6.6.16, TypeORM 0.3.31) each rebuilt the same schema from their own schema definitions into a separate database, and the same inventory script counted each category.
+**Method**: We used handwritten SQL to create a baseline PostgreSQL database covering eleven categories of DDL examined in the experiment (row-level security, policies, per-table grants, triggers, CHECK constraints, composite primary and foreign keys, column comments, partial indexes and others). Four ORMs (Prisma 6.19.3, Drizzle ORM 0.38.4, MikroORM 6.6.16, TypeORM 0.3.31) each rebuilt the same schema from their own schema definitions into a separate database, and the same script then counted the objects in each category.
 
 **Results and decision**:
 
